@@ -1,0 +1,17 @@
+# Data handling and charts
+pandas>=3.1
+numpy>=2.5
+matplotlib>=3.11
+seaborn>=0.13
+
+# Machine learning and experiment tracking
+scikit-learn>=1.9
+mlflow>=3.18
+
+# AWS (S3 access)
+boto3>=1.44
+botocore[crt]>=1.44
+
+# Running the notebook
+jupyter>=1.1
+ipykernel>=7.4

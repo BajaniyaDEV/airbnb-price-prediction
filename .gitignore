@@ -1,0 +1,22 @@
+# Python virtual environment
+venv/
+
+# Data (stored in S3, not in Git)
+data/
+*.csv
+
+# MLflow tracking files (database, artifacts and models)
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Jupyter and Python caches
+.ipynb_checkpoints/
+__pycache__/
+
+# macOS
+.DS_Store
+
+# Secrets and credentials - never commit these
+.env
+.aws/
